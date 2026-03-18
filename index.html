@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 A Special Gift For You - Happy Ugadi!</title>
+    <meta name="description" content="Open this special gift to discover a festive Ugadi surprise!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- STAGE 1: Gift Box -->
+    <section class="gift-stage" id="giftStage">
+        <h2 class="gift-title">🎁 You Have a Special Gift!</h2>
+        <p class="gift-subtitle">Tap the gift to open it</p>
+
+        <div class="gift-wrapper" id="giftWrapper">
+            <div class="gift-box" id="giftBox">
+                <!-- Lid -->
+                <div class="gift-lid" id="giftLid">
+                    <div class="lid-top"></div>
+                    <div class="lid-bow">
+                        <div class="bow-left"></div>
+                        <div class="bow-right"></div>
+                        <div class="bow-knot"></div>
+                    </div>
+                </div>
+                <!-- Base -->
+                <div class="gift-base">
+                    <div class="ribbon-v"></div>
+                    <div class="ribbon-h"></div>
+                </div>
+                <!-- Glow -->
+                <div class="gift-glow" id="giftGlow"></div>
+            </div>
+            <div class="gift-shadow"></div>
+        </div>
+        <p class="click-hint">✨ Click to unwrap ✨</p>
+    </section>
+
+    <!-- STAGE 2: Ugadi Celebration -->
+    <section class="celebration-stage hidden" id="celebrationStage">
+        <div class="fireworks-canvas" id="fireworksCanvas"></div>
+
+        <div class="celebration-content">
+            <div class="mango-leaves-top">
+                <span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span>
+            </div>
+
+            <div class="rangoli-border">
+                <div class="main-message">
+                    <div class="kalash-icon">🪔</div>
+                    <h1 class="ugadi-title">
+                        <span class="title-line-1">Happy</span>
+                        <span class="title-line-2">Ugadi!</span>
+                    </h1>
+                    <div class="ugadi-year">🌸 2026 🌸</div>
+                    <p class="ugadi-wish">
+                        May this New Year bring you joy, prosperity,<br>
+                        and a life as colorful as the Ugadi Pachadi! 🎉
+                    </p>
+                    <div class="ugadi-elements">
+                        <div class="element" data-tooltip="Sweet beginnings">🍬</div>
+                        <div class="element" data-tooltip="Neem for strength">🌿</div>
+                        <div class="element" data-tooltip="Mango for love">🥭</div>
+                        <div class="element" data-tooltip="Jaggery for happiness">🍯</div>
+                        <div class="element" data-tooltip="Tamarind for new experiences">🌶️</div>
+                    </div>
+                    <div class="blessing-text">
+                        "ಯುಗಾದಿ ಹಬ್ಬದ ಶುಭಾಶಯಗಳು" 🙏
+                    </div>
+                    <button class="replay-btn" id="replayBtn">🎁 Open Again</button>
+                </div>
+            </div>
+
+            <div class="mango-leaves-bottom">
+                <span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span><span>🥭</span><span>🌿</span>
+            </div>
+        </div>
+
+        <!-- Confetti -->
+        <div class="confetti-container" id="confettiContainer"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
